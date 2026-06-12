@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Museum 2120</title>
+    <link rel="stylesheet" href="css/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Orbitron:wght@400..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section class="page show" id="entry">
+        <h1>MUSEUM 2120</h1>
+        <p>ARCHIVE 03 : HUMAN MOTION</p>
+        <button class="btn_next" id="enter_archive">ENTER ARCHIVE</button>
+    </section>
+    <section class="page" id="room1">
+        <h2>ORIGIN OF MOTION</h2>
+        <div class="room">
+            <div class="area history">
+                <p id="history_title"></p>
+                <div class="artifact_history" id="history1">
+                    <p class="history_info">Era <span id="era"></span> </p>
+                    <div class="separator"></div>
+                    <p class="history_info">Location <span id="place"></span> </p>
+                    <div class="separator"></div>
+                    <p class="history_info">Object <span id="object"></span> </p>
+                    <div class="separator"></div>
+                    <p class="history_info">Material <span id="material"></span> </p>
+                </div>
+            </div>
+            
+            <div class="area">
+                <div id="artifacts">
+                    <img src="dummy_wheel.png" alt="Potter's Wheel Image1" class="artifact active" id="artifact1">
+                    <img src="dummy_wheel.png" alt="Potter's Wheel Image2" class="artifact" id="artifact2">
+                    <img src="dummy_wheel.png" alt="Potter's Wheel Image3" class="artifact" id="artifact3">
+                    <img src="dummy_wheel.png" alt="Potter's Wheel Image4" class="artifact" id="artifact4">
+                    <img src="dummy_wheel.png" alt="Potter's Wheel Image5" class="artifact" id="artifact5">
+                    <img src="dummy_wheel.png" alt="Potter's Wheel Image6" class="artifact" id="artifact6">
+                    <img src="dummy_wheel.png" alt="Potter's Wheel Image7" class="artifact" id="artifact7">
+                </div>
+                <div id="display">
+                    <div id="display_container">
+                        <img src="dummy_wheel.png" alt="Potter's Wheel Image1" id="artifact_display">
+                    </div>
+                </div>
+            </div>
+            <div class="area info">
+                <p id="info1"></p>
+            </div>
+        </div>
+        <button class="btn_next" id="end_journey">End Journey</button>
+    </section>
+    <section class="page" id="room2">
+        <h2>CIVILIZATION ARCHIVE</h2>
+        <div class="room">
+            <div id="civ_card">
+                <div class="cards">Civilisation 1</div>
+                <div class="cards">Civilisation 1</div>
+                <div class="cards">Civilisation 1</div>
+            </div>
+            <div id="civ_trasport_history">
+                About transport history of civilisations
+            </div>
+        </div>
+    </section>
+    <section class="page" id="room3">
+        <h2>THE MACHINE AGE</h2>
+        <div class="room">
+            <div class="machineries">
+                Machines in motion. Hover on any machine shows the history and evolution.
+            </div>
+        </div>
+    </section>
+    <section class="page" id="room4">
+        <h2>AUTOMOBILE ERA</h2>
+        <div class="room">
+            <div class="cars">
+                <div class="car">Car 1</div>
+                <div class="car">Car 2</div>
+                <div class="car">Car 3</div>
+            </div>
+        </div>
+    </section>
+    <section class="page" id="room5">
+        <h2>SPEED OBSESSION</h2>
+        <div class="room">
+            <div class="super_speed_engines">
+                <div class="engine_card" id="specific_engine_name">Speed engine 1</div>
+                <div class="engine_card" id="specific_engine_name">Speed engine 2</div>
+                <div class="engine_card" id="specific_engine_name">Speed engine 3</div>
+            </div>
+        </div>
+    </section>
+    <section class="page" id="room6">
+        <h2>FUTURE LAB</h2>
+        <div class="room">
+            <div class="sci_fi_engines">
+                <div class="sci_fi_engine">Sci-fi engine 1</div>
+                <div class="sci_fi_engine">Sci-fi engine 2</div>
+                <div class="sci_fi_engine">Sci-fi engine 3</div>
+            </div>
+        </div>
+    </section>
+    <section class="page" id="exit">
+        <h2>REFLECTION CHAMBER</h2>
+        <p>Wheel Image</p>
+        <p>Final Statement/Question</p>
+    </section>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

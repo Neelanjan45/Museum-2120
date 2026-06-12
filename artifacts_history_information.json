@@ -1,0 +1,67 @@
+{
+    "artifacts": [
+        {
+            "id": 1,
+            "title": "Archive node 01",
+            "era": "3500 bce",
+            "place": "Mesopotamia",
+            "object": "Potter's Wheel",
+            "material": "stone",
+            "description": "A heavy slow turning disc used for making symmetrical pottery items. this revolutionary mechanism eventually inspired the use of wheels for transportation and machinery."
+        },
+        {
+            "id": 2,
+            "title": "Archive node 02",
+            "era": "3350 bce",
+            "place": "Ljubljana Marshes, Slovenia",
+            "object": "transport Wheel",
+            "material": "wood",
+            "description": "The earliest wheels were cut directly from tree trunks or constructed from three separate wooden planks fastened together with copper staples."
+        },
+        {
+            "id": 3,
+            "title": "Archive node 03",
+            "era": "2000 bce",
+            "place": "Ural Mountains, Russia",
+            "object": "spoked Wheel",
+            "material": "wood",
+            "description": "Invented by the Sintashta culture, craftsmen carved out the heavy interior of the wooden disc, leaving a central hub, a rim, and thin wooden rods (spokes)."
+        },
+        {
+            "id": 4,
+            "title": "Archive node 04",
+            "era": "1000 bce",
+            "place": "Celts",
+            "object": "iron Wheel",
+            "material": "iron",
+            "description": "Celtic wheelwrights mastered the 'iron tire.' They heated a solid ring of iron, placed it over a wooden spoked wheel, and cooled it with water. The shrinking iron bound the wooden pieces tightly together."
+        },
+        {
+            "id": 5,
+            "title": "Archive node 05",
+            "era": "1800 ce",
+            "place": "U.K.",
+            "object": "steel Wheel",
+            "material": "steel",
+            "description": "The Industrial Revolution introduced structural steel. This allowed for the invention of wire-spoked wheels (like modern bicycle wheels), which used tensioned steel wires to support massive weight with minimal material."
+        },
+        {
+            "id": 6,
+            "title": "Archive node 06",
+            "era": "1840 ce",
+            "place": "London",
+            "object": "solid rubber Wheel",
+            "material": "solid rubber",
+            "description": "Following Charles Goodyear’s invention of vulcanized rubber, solid rubber bands were stretched over steel and wooden wheels."
+        },
+        {
+            "id": 7,
+            "title": "Archive node 07",
+            "era": "1930 ce",
+            "place": "Germany",
+            "object": "Synthetic Rubber and Alloys wheel",
+            "material": "rubber and alloy",
+            "description": "Modern wheels use a two-part material system. The inner rim is made of cast aluminum or magnesium alloys (for lightweight strength), while the outer tire is made of synthetic rubber reinforced with steel cords and chemical compounds like silica."
+        }
+    ]
+}

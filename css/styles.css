@@ -1,0 +1,212 @@
+:root {
+    --bg-primary: #111827;
+    --text-primary: #F3F4F6;
+    --panel-primary: #6E7B8B;
+    --panel-secondary: #B8B2A7;
+    --highlight-primary: #ba6209;
+    --highlight-secondary: #9c3f06;
+    --text-secondary: #33D6FF;
+    --text-tertiary: #33D6FF;
+    --shadow-primary: rgba(186, 98, 9, 1);
+    --shadow-secondary: rgba(156, 63, 6, 1);
+}
+
+body {
+    padding: 20px;
+    font-family: 'Space Grotesk';
+    background-color: var(--bg-primary);
+}
+
+h1, h2 {
+    font-family: 'Orbitron';
+}
+
+.page {
+    color: var(--text-primary);
+    display: none;
+    padding: 30px;    
+    margin-bottom: 20px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.show {
+    display: flex;
+    
+    /* Step 1: Set the starting state to invisible */
+    opacity: 0; 
+    
+    /* Step 2: Reference your animation name, set duration, and speed curve */
+    animation: fadeIn 2.5s ease-in-out;
+    
+    /* Step 3: Tell the browser to freeze the last frame (opacity: 1) when done */
+    animation-fill-mode: forwards; 
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+#entry, #exit {
+    height: calc(91vh - 80px);
+    justify-content: center;
+}
+
+.btn_next {
+    height: 100px;
+    width: 100px;
+    padding: 20px;
+    border-radius: 50%;
+    background-color: var(--panel-primary);
+    color: var(--text-primary);
+    margin-top: 20px;
+    border: none;
+    text-align: center;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.room {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 85%;
+    flex-wrap: wrap;
+}
+
+.area {
+    display: flex;
+    gap: 20px;
+}
+
+.history {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background-color: var(--panel-primary);
+    border-radius: 30px 0;
+}
+
+#history1 {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 15px;
+}
+
+.history_info {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 14px;
+}
+
+#history_title,
+.history_info > span {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.separator {
+    height: 100%;
+    width: 2px;
+    border-left: 2px solid var(--highlight-secondary);
+}
+
+#artifacts {
+    display: flex;
+    height: 400px;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+    /* background-color: var(--panel-highlight); */
+    padding: 20px;
+}
+
+.artifact {
+    height: 50px;
+    width: 50px;
+    cursor: pointer;
+    filter: blur(3px);
+    border-radius: 50%;
+}
+
+.active {
+    filter: none;
+    animation: glowPulse 2s infinite;
+}
+
+@keyframes glowPulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(from var(--highlight-primary) r g b / 0.7); /* Initial sharp shadow */
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 15px rgba(from var(--highlight-primary) r g b / 0); /* Radiates out and fades */
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(from var(--highlight-primary) r g b / 0); /* Resets silently */
+  }
+}
+
+#artifact2, #artifact6 {
+    margin-left: calc((100% / 4) * 1);
+}
+#artifact3, #artifact5 {
+    margin-left: calc((100% / 4) * 2);
+}
+#artifact4 {
+    margin-left: calc((100% / 4) * 3);
+}
+
+#display {
+    flex: 1;
+    padding: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#display_container {
+    width: 90%;
+    height: 90%;
+}
+
+#artifact_display {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 101px;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  
+    box-shadow: 0 10px 20px rgb(from var(--highlight-secondary) r g b / 0.9);
+}
+
+.info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: var(--panel-primary);
+}
+
+#info1 {
+    font-size: 14px;
+    letter-spacing: 1px;
+    word-spacing: 4px;
+    text-align: justify;
+    margin: 20px 30px;
+}
